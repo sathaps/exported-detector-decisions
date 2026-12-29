@@ -1,0 +1,44 @@
+[
+ {
+  "series": "machine_temperature_system_failure",
+  "kernel": "linear",
+  "n": 22646,
+  "label1": 988,
+  "differs": 1
+ },
+ {
+  "series": "machine_temperature_system_failure",
+  "kernel": "rbf",
+  "n": 22646,
+  "label1": 1133,
+  "differs": 0
+ },
+ {
+  "series": "ambient_temperature_system_failure",
+  "kernel": "linear",
+  "n": 7218,
+  "label1": 266,
+  "differs": 0
+ },
+ {
+  "series": "ambient_temperature_system_failure",
+  "kernel": "rbf",
+  "n": 7218,
+  "label1": 706,
+  "differs": 0
+ },
+ {
+  "series": "rogue_agent_key_updown",
+  "kernel": "linear",
+  "n": 5266,
+  "label1": 3241,
+  "differs": 0
+ },
+ {
+  "series": "rogue_agent_key_updown",
+  "kernel": "rbf",
+  "n": 5266,
+  "label1": 3412,
+  "differs": 0
+ }
+]

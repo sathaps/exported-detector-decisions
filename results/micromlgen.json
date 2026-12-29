@@ -1,0 +1,62 @@
+[
+ {
+  "signal": "machine",
+  "kernel": "linear",
+  "n": 22646,
+  "code_label_0": 0,
+  "code_label_1": 22646,
+  "src_out": 987,
+  "mismatch_0_is_inlier": 21659,
+  "rho": 0.0031161438218421217
+ },
+ {
+  "signal": "machine",
+  "kernel": "rbf",
+  "n": 22646,
+  "code_label_0": 0,
+  "code_label_1": 22646,
+  "src_out": 1133,
+  "mismatch_0_is_inlier": 21513,
+  "rho": 161.8908901765217
+ },
+ {
+  "signal": "ambient",
+  "kernel": "linear",
+  "n": 7218,
+  "code_label_0": 0,
+  "code_label_1": 7218,
+  "src_out": 266,
+  "mismatch_0_is_inlier": 6952,
+  "rho": 0.45083902095505085
+ },
+ {
+  "signal": "ambient",
+  "kernel": "rbf",
+  "n": 7218,
+  "code_label_0": 0,
+  "code_label_1": 7218,
+  "src_out": 706,
+  "mismatch_0_is_inlier": 6512,
+  "rho": 52.88151012703434
+ },
+ {
+  "signal": "keyupdown",
+  "kernel": "linear",
+  "n": 5266,
+  "code_label_0": 0,
+  "code_label_1": 5266,
+  "src_out": 3241,
+  "mismatch_0_is_inlier": 2025,
+  "rho": -0.0
+ },
+ {
+  "signal": "keyupdown",
+  "kernel": "rbf",
+  "n": 5266,
+  "code_label_0": 0,
+  "code_label_1": 5266,
+  "src_out": 3412,
+  "mismatch_0_is_inlier": 1854,
+  "rho": 41.672775073631236
+ }
+]

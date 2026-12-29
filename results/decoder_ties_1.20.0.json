@@ -1,0 +1,26 @@
+{
+ "ocsvm_lin": {
+  "src_score": 0.0,
+  "src_label": -1,
+  "exp_score": 0.0,
+  "exp_label": 0
+ },
+ "sgd": {
+  "src_score": 0.0,
+  "src_label": 1,
+  "exp_score": 0.0,
+  "exp_label": 0
+ },
+ "iforest": {
+  "src_score": 0.0,
+  "src_label": 1,
+  "exp_score": 0.0,
+  "exp_label": 1
+ },
+ "lof": {
+  "src_score": 0.0,
+  "src_label": 1,
+  "exp_score": 0.0,
+  "exp_label": 1
+ }
+}
